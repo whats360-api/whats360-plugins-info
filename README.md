@@ -8,17 +8,24 @@ This repository holds no plugin code. It is an index: where each plugin lives, w
 
 ## Order alert plugins
 
-| Plugin | Platform | Repository | Latest tag | Status |
-|---|---|---|---|---|
-| Whats360 Order Alerts | Drupal 11.5+ with Drupal Commerce 3.x | [whats360-drupal-plugin](https://github.com/whats360-api/whats360-drupal-plugin) | none yet (1.0.0 in development) | Source available on GitHub; not submitted to drupal.org yet |
-| Whats360 Order Alerts for HikaShop | Joomla 5 and 6 (HikaShop) | [whats360-joomla-plugin](https://github.com/whats360-api/whats360-joomla-plugin) | v1.6.0-rc2 | Source available on GitHub |
-| Whats360 Order Alerts for JoomShopping | Joomla 5 and 6 (JoomShopping) | [whats360-joomshopping-plugin](https://github.com/whats360-api/whats360-joomshopping-plugin) | v1.0.0 | Source available on GitHub |
-| Whats360 Order Alerts for VirtueMart | Joomla 5 (VirtueMart) | [whats360-virtuemart-plugin](https://github.com/whats360-api/whats360-virtuemart-plugin) | v1.0.2 | Source available on GitHub |
-| Whats360 Order Alerts for Phoca Cart | Joomla 6 (Phoca Cart) | [whats360-phocacart-plugin](https://github.com/whats360-api/whats360-phocacart-plugin) | v1.0.0 | Source available on GitHub |
-| Whats360 Order Alerts for J2Commerce | Joomla 6 (J2Commerce) | [whats360-j2commerce-plugin](https://github.com/whats360-api/whats360-j2commerce-plugin) | v1.0.1 | Source available on GitHub |
-| Whats360 Notifications | WordPress and WooCommerce | [whats360-wordpress-plugin](https://github.com/whats360-api/whats360-wordpress-plugin) | v1.1.10 | Source available on GitHub |
-| Notivane Order Alerts | WordPress (legacy archive) | [notivane-order-alerts](https://github.com/whats360-api/notivane-order-alerts) | none | Archive and update feed for the 1.5.x line |
-| Whats360 for viaSocket | viaSocket automation | [whats360-viasocket-plugin](https://github.com/whats360-api/whats360-viasocket-plugin) | none | Source available on GitHub |
+Every name below is the first heading of that repository's own README, and every version is the newest tag in that repository.
+
+| Plugin | Platform | Repository | Latest tag |
+|---|---|---|---|
+| Whats360 Order Alerts (Drupal) | Drupal 11.5+ with Drupal Commerce 3.x | [whats360-drupal-plugin](https://github.com/whats360-api/whats360-drupal-plugin) | none yet (1.0.0 in development) |
+| Whats360 Order Alerts for HikaShop (Joomla) | Joomla 5 and 6 with HikaShop | [whats360-joomla-plugin](https://github.com/whats360-api/whats360-joomla-plugin) | v1.6.0-rc2 |
+| Whats360 Order Alerts for JoomShopping | Joomla 5 and 6 with JoomShopping | [whats360-joomshopping-plugin](https://github.com/whats360-api/whats360-joomshopping-plugin) | v1.0.0 |
+| Whats360 Order Alerts for VirtueMart | Joomla 5 with VirtueMart | [whats360-virtuemart-plugin](https://github.com/whats360-api/whats360-virtuemart-plugin) | v1.0.2 |
+| Whats360 Order Alerts for Phoca Cart | Joomla 6 with Phoca Cart | [whats360-phocacart-plugin](https://github.com/whats360-api/whats360-phocacart-plugin) | v1.0.0 |
+| Whats360 Order Alerts for J2Commerce | Joomla 6 with J2Commerce | [whats360-j2commerce-plugin](https://github.com/whats360-api/whats360-j2commerce-plugin) | v1.0.1 |
+| Whats360 Notifications for WordPress | WordPress 6.0+ and PHP 7.4+ (WooCommerce and eight more stores) | [whats360-wordpress-plugin](https://github.com/whats360-api/whats360-wordpress-plugin) | v1.1.10 |
+| Whats360 — WhatsApp API (viaSocket plug) | viaSocket automation | [whats360-viasocket-plugin](https://github.com/whats360-api/whats360-viasocket-plugin) | none |
+| Whats360 Order Alerts: download and update host | Download and update feed for the WordPress plugin | [notivane-order-alerts](https://github.com/whats360-api/notivane-order-alerts) | none |
+
+Two notes on names, because they differ from the repository names:
+
+- The WordPress plugin is called **Notivane Order Alerts** inside WordPress and on WordPress.org (slug `notivane-order-alerts`). Its repository is `whats360-wordpress-plugin`.
+- `notivane-order-alerts` is a separate repository: it hosts the download and update feed for that plugin, not the plugin source.
 
 ## What every order alert plugin does
 
