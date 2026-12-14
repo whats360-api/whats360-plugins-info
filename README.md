@@ -10,7 +10,7 @@ This repository holds no plugin code. It is an index: where each plugin lives, w
 
 | Plugin | Platform | Repository | Latest tag | Status |
 |---|---|---|---|---|
-| Whats360 Order Alerts | Drupal 11.5+ with Drupal Commerce 3.x | [whats360-drupal-plugin](https://github.com/whats360-api/whats360-drupal-plugin) | none yet (1.0.0 in development) | Source available on GitHub; not submitted to drupal.org yet |
+| Whats360 Order Alerts | Drupal 11.5+ with Drupal Commerce 3.x | [whats360-drupal-plugin](https://github.com/whats360-api/whats360-drupal-plugin) | 1.0.0 | Project page on drupal.org: https://www.drupal.org/project/whats360_order_alerts · release 1.0.0: https://www.drupal.org/project/whats360_order_alerts/releases/1.0.0 · Packagist: https://packagist.org/packages/whats360/whats360-order-alerts · guides: https://github.com/whats360-api/whats360-drupal-plugin/tree/main/docs · **the 1.0.0 package published on drupal.org is being repackaged (files nested one level too deep); use the GitHub tag or Packagist until 1.0.1 is out** |
 | Whats360 Order Alerts for HikaShop | Joomla 5 and 6 (HikaShop) | [whats360-joomla-plugin](https://github.com/whats360-api/whats360-joomla-plugin) | v1.6.0-rc2 | Source available on GitHub |
 | Whats360 Order Alerts for JoomShopping | Joomla 5 and 6 (JoomShopping) | [whats360-joomshopping-plugin](https://github.com/whats360-api/whats360-joomshopping-plugin) | v1.0.0 | Source available on GitHub |
 | Whats360 Order Alerts for VirtueMart | Joomla 5 (VirtueMart) | [whats360-virtuemart-plugin](https://github.com/whats360-api/whats360-virtuemart-plugin) | v1.0.2 | Source available on GitHub |
