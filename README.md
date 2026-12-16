@@ -19,6 +19,7 @@ This repository holds no plugin code. It is an index: where each plugin lives, w
 | Whats360 Notifications | WordPress and WooCommerce | [whats360-wordpress-plugin](https://github.com/whats360-api/whats360-wordpress-plugin) | v1.1.10 | Source available on GitHub |
 | Notivane Order Alerts | WordPress (legacy archive) | [notivane-order-alerts](https://github.com/whats360-api/notivane-order-alerts) | none | Archive and update feed for the 1.5.x line |
 | Whats360 for viaSocket | viaSocket automation | [whats360-viasocket-plugin](https://github.com/whats360-api/whats360-viasocket-plugin) | none | Source available on GitHub |
+| Whats360 for IFTTT | IFTTT automation | [whats360-ifttt-service](https://github.com/whats360-api/whats360-ifttt-service) | v1.0.0 | IFTTT service page: https://ifttt.ai/services/whats360 (submitted, under review) · Live docs: https://w360oct.alwaysdata.net/ifttt-staging/docs · PDF guide: https://github.com/whats360-api/whats360-ifttt-service/blob/main/docs/ar/whats360-ifttt-guide-ar.pdf |
 
 ## What every order alert plugin does
 
